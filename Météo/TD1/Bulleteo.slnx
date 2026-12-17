@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Bulleteo.ApiService/Bulleteo.ApiService.csproj" />
+  <Project Path="Bulleteo.AppHost/Bulleteo.AppHost.csproj" />
+  <Project Path="Bulleteo.Domain/Bulleteo.Domain.csproj" Id="dac7b46b-25f5-4349-8795-7ed44c009a7d" />
+  <Project Path="Bulleteo.ServiceDefaults/Bulleteo.ServiceDefaults.csproj" />
+  <Project Path="Bulleteo.Tests/Bulleteo.Tests.csproj" />
+  <Project Path="Bulleteo.Web/Bulleteo.Web.csproj" />
+</Solution>

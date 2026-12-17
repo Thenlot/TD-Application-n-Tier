@@ -1,0 +1,203 @@
+﻿@ApiService_HostAddress = http://localhost:5396/api/v1
+@Forecast = {{ApiService_HostAddress}}/forecasts
+@City= {{ApiService_HostAddress}}/cities
+
+GET {{Forecast}}/1
+Accept: application/json
+###
+
+GET {{Forecast}}
+Accept: application/json
+###
+
+GET {{Forecast}}?date=2026-11-09&cityId=1
+Accept: application/json
+###
+
+GET {{City}}/1
+Accept: application/json
+###
+
+POST {{City}}
+Content-Type: application/json
+{
+  "name": "Mulhouse",
+  "latitude": 47.752,
+  "longitude": 7.3287
+}
+###
+
+POST {{City}}/bulk
+Content-Type: application/json
+[
+  {
+    "name": "Mulhouse",
+    "latitude": 47.752,
+    "longitude": 7.3287
+  },
+  {
+    "name": "Strasbourg",
+    "latitude": 48.5839,
+    "longitude": 7.7455
+  },
+  {
+    "name": "Colmar",
+    "latitude": 48.0808,
+    "longitude": 7.3558
+  },
+  {
+    "name": "Paris",
+    "latitude": 48.8534,
+    "longitude": 2.3488
+  }
+]
+###
+
+POST {{Forecast}}/bulk
+Content-Type: application/json
+[
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 1 d}}",
+    "min": 22.5,
+    "max": 38.8,
+    "code": 0,
+    "cityId": 1
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 2 d}}",
+    "min": 18,
+    "max": 25.7,
+    "code": 2,
+    "cityId": 1
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 3 d}}",
+    "min": 19.5,
+    "max": 20.9,
+    "code": 51,
+    "cityId": 1
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 4 d}}",
+    "min": -4,
+    "max": 0,
+    "code": 71,
+    "cityId": 1
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 5 d}}",
+    "min": -1,
+    "max": 5.5,
+    "code": 48,
+    "cityId": 1
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 1 d}}",
+    "min": 22,
+    "max": 39,
+    "code": 0,
+    "cityId": 2
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 2 d}}",
+    "min": 18.8,
+    "max": 25,
+    "code": 2,
+    "cityId": 2
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 3 d}}",
+    "min": 19,
+    "max": 20,
+    "code": 51,
+    "cityId": 2
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 4 d}}",
+    "min": -5,
+    "max": -1,
+    "code": 73,
+    "cityId": 2
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 5 d}}",
+    "min": 0,
+    "max": 5.5,
+    "code": 48,
+    "cityId": 2
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 1 d}}",
+    "min": 20,
+    "max": 40,
+    "code": 0,
+    "cityId": 3
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 2 d}}",
+    "min": 15,
+    "max": 25,
+    "code": 2,
+    "cityId": 3
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 3 d}}",
+    "min": 20,
+    "max": 25,
+    "code": 51,
+    "cityId": 3
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 4 d}}",
+    "min": -5,
+    "max": 0,
+    "code": 73,
+    "cityId": 3
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 5 d}}",
+    "min": 0,
+    "max": 5,
+    "code": 48,
+    "cityId": 3
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 1 d}}",
+    "min": 24,
+    "max": 44,
+    "code": 0,
+    "cityId": 4
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 2 d}}",
+    "min": 14,
+    "max": 24,
+    "code": 2,
+    "cityId": 4
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 3 d}}",
+    "min": 24,
+    "max": 24,
+    "code": 51,
+    "cityId": 4
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 4 d}}",
+    "min": -4,
+    "max": 4,
+    "code": 73,
+    "cityId": 4
+  },
+  {
+    "date": "{{$datetime "yyyy-MM-dd" 5 d}}",
+    "min": 4,
+    "max": 14,
+    "code": 48,
+    "cityId": 4
+  }
+]
+###
+
+POST {{ApiService_HostAddress}}/admin/fetch
+###

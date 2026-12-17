@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="Bulleteo.ApiService/Bulleteo.ApiService.csproj" />
+  <Project Path="Bulleteo.AppHost/Bulleteo.AppHost.csproj">
+    <BuildDependency Project="Bulleteo.Domain/Bulleteo.Domain.csproj" />
+    <BuildDependency Project="Bulleteo.Infrastructure/Bulleteo.Infrastructure.csproj" />
+    <BuildDependency Project="Bulleteo.ServiceDefaults/Bulleteo.ServiceDefaults.csproj" />
+  </Project>
+  <Project Path="Bulleteo.Domain.Tests/Bulleteo.Domain.Tests.csproj" Id="bf72982a-3b85-496a-9e3d-5eb11c3f20f2" />
+  <Project Path="Bulleteo.Domain/Bulleteo.Domain.csproj" Id="dac7b46b-25f5-4349-8795-7ed44c009a7d" />
+  <Project Path="Bulleteo.Infrastructure.Tests/Bulleteo.Infrastructure.Tests.csproj" Id="6f7c140e-ba07-4571-9a0f-d6b4dfa49ecd">
+    <Build Solution="Debug|*" Project="false" />
+  </Project>
+  <Project Path="Bulleteo.Infrastructure/Bulleteo.Infrastructure.csproj" Id="66f769f0-80db-44f8-a79b-782d45dd86fa" />
+  <Project Path="Bulleteo.ServiceDefaults/Bulleteo.ServiceDefaults.csproj" />
+  <Project Path="Bulleteo.Web/Bulleteo.Web.csproj" />
+</Solution>

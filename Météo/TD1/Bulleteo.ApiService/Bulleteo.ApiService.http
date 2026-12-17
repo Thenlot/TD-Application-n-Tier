@@ -1,0 +1,68 @@
+@ApiService_HostAddress = http://localhost:5396/api/v1/forecasts
+
+GET {{ApiService_HostAddress}}/1
+Accept: application/json
+###
+
+GET {{ApiService_HostAddress}}
+Accept: application/json
+###
+
+GET {{ApiService_HostAddress}}?date=2026-10-05
+Accept: application/json
+###
+
+# @name day1
+POST {{ApiService_HostAddress}}
+Content-Type: application/json
+{
+  "date": "{{$datetime "yyyy-MM-dd" 1 d}}",
+  "min": 22.5,
+  "max": 38.8,
+  "code": 0
+}
+###
+
+# @name day2
+POST {{ApiService_HostAddress}}
+Content-Type: application/json
+{
+  "date": "{{$datetime "yyyy-MM-dd" 2 d}}",
+  "min": 18,
+  "max": 25.7,
+  "code": 2
+}
+###
+
+# @name day3
+POST {{ApiService_HostAddress}}
+Content-Type: application/json
+{
+  "date": "{{$datetime "yyyy-MM-dd" 3 d}}",
+  "min": 19.5,
+  "max": 20.9,
+  "code": 51
+}
+###
+
+# @name day4
+POST {{ApiService_HostAddress}}
+Content-Type: application/json
+{
+  "date": "{{$datetime "yyyy-MM-dd" 4 d}}",
+  "min": -4,
+  "max": 0,
+  "code": 71
+}
+###
+
+# @name day5
+POST {{ApiService_HostAddress}}
+Content-Type: application/json
+{
+  "date": "{{$datetime "yyyy-MM-dd" 5 d}}",
+  "min": -1,
+  "max": 5.5,
+  "code": 48
+}
+###
